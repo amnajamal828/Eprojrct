@@ -1,0 +1,121 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #0f0f0f;
+      color: #e0e0e0;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      padding: 60px 0 100px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: clamp(3.2rem, 8vw, 5.5rem);
+      font-weight: 700;
+      letter-spacing: -1.5px;
+      background: linear-gradient(90deg, #a78bfa, #7dd3fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 16px;
+    }
+
+    .tagline {
+      font-size: 1.4rem;
+      color: #a0a0a0;
+      max-width: 580px;
+      margin: 0 auto 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      background: #7c3aed;
+      color: white;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: 500;
+      font-size: 1.1rem;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #8b5cf6;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(139, 92, 246, 0.25);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid #7c3aed;
+      color: #d1d5db;
+      margin-left: 16px;
+    }
+
+    .btn-outline:hover {
+      background: rgba(124, 58, 237, 0.08);
+    }
+
+    main {
+      padding-bottom: 120px;
+    }
+
+    section {
+      margin: 120px 0;
+    }
+
+    h2 {
+      font-size: 2.8rem;
+      text-align: center;
+      margin-bottom: 60px;
+      color: #c4b5fd;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
+    }
+
+    .card {
+      background: #171717;
+      border-radius: 16px;
+      padding: 32px;
+      border: 1px solid #2a2a2a;
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #7c3aed;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+
+    footer {
+      text-align: center;
+      padding: 60px 0 100px;
+      color: #666;
+      font-size: 0.95rem;
+      border-top: 1px solid #222;
+    }
+
+    @media (max-width: 640px) {
+      header { padding: 80px 0 60px; }
+      h1 { font-size: 3.8rem; }
+      .btn { padding: 12px 28px; }
+    }
